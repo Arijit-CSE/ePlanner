@@ -65,7 +65,9 @@ export default function LandingView({ data, registration, summary = true }) {
           <a href="#register" onClick={goRegister} className="lp-btn lp-btn-sm">{live ? 'Register' : 'Details'}</a></div></nav>
 
         <header className="lp-hero" style={data.bannerUrl ? { '--banner': `url("${assetUrl(data.bannerUrl)}")` } : undefined}>
-          <div className={`lp-hero-img ${data.bannerUrl ? '' : 'empty'}`} />
+          <div className={`lp-hero-img ${data.bannerUrl ? '' : 'empty'}`}>
+            {data.bannerUrl && <Img src={data.bannerUrl} alt="" className="lp-banner-image" />}
+          </div>
           <div className="lp-hero-in">
             <span className="lp-cat">{data.category}</span>
             <h1>{title}</h1>
