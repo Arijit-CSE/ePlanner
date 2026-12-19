@@ -58,7 +58,7 @@
 .lp-minimal .lp-hero h1 { font-weight: 700; font-size: clamp(2.2rem, 7cqw, 4.2rem); } .lp-minimal .lp-cat { background: none; color: var(--lp-primary); padding: 0; letter-spacing: .14em; } .lp-minimal .lp-btn { border-radius: 0; } .lp-minimal .lp-card { border-radius: 4px; box-shadow: none; } .lp-minimal .lp-sec h2 { font-size: 1.35rem; text-transform: uppercase; letter-spacing: .1em; font-weight: 700; } .lp-minimal .lp-body { max-width: 1320px; } .lp-minimal .lp-highlights li { border-radius: 0; background: none; border-left: 3px solid var(--lp-primary); padding: 4px 14px; }
 @container lp (max-width: 620px) {
   .lp-nav-in, .lp-hero-in, .lp-body, .lp-foot { padding-left: 16px; padding-right: 16px; } .lp-timeline li { grid-template-columns: 1fr; gap: 4px; } .lp-classic .lp-hero-img { height: 190px; }
-  .lp-modern .lp-hero { min-height: 360px; } .lp-minimal .lp-hero-img { width: calc(100% - 32px); height: 200px; } .lp-card { padding: 18px; } .lp-hero-in { gap: 12px; } .lp-sponsor { min-width: 130px; }
+  .lp-modern .lp-hero { min-height: 360px; } .lp-modern .lp-hero-img { background-size: 100% auto, cover; background-position: top center, center; } .lp-minimal .lp-hero-img { width: calc(100% - 32px); height: 200px; } .lp-card { padding: 18px; } .lp-hero-in { gap: 12px; } .lp-sponsor { min-width: 130px; }
 }
 /* ===== Aurora: vibrant gradient hero with centered event details ===== */
 .lp-aurora .lp-hero { min-height: 440px; display: flex; align-items: center; background: radial-gradient(ellipse at 18% 20%, color-mix(in srgb, var(--lp-secondary) 28%, transparent), transparent 42%), radial-gradient(ellipse at 82% 78%, color-mix(in srgb, var(--lp-primary) 24%, transparent), transparent 48%); }
