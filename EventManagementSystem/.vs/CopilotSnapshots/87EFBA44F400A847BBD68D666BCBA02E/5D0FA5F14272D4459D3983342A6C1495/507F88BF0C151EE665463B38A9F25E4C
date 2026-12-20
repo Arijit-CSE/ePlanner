@@ -1,0 +1,31 @@
+﻿{
+  "Logging": {
+    "LogLevel": {
+      "Default": "Information",
+      "Microsoft.AspNetCore": "Warning"
+    }
+  },
+  "AllowedHosts": "*",
+  "ConnectionStrings": { "Default": "Server=db86817.databaseasp.net; Database=db86817; User Id=db86817; Password=********; Encrypt=False; MultipleActiveResultSets=True;" },
+  "Jwt": {
+    "Issuer": "EventPlatform",
+    "Audience": "EventPlatformClients",
+    "Key": "CHANGE-ME-use-a-long-random-secret-of-at-least-32-chars!",
+    "ExpiryMinutes": 480
+  },
+  "App": { "PublicBaseUrl": "http://localhost:3000" },
+  "Cors": { "Origins": [ "http://localhost:3000", "http://localhost:5173", "http://localhost:4200" ] },
+  "Smtp": {
+    "Host": "smtp.gmail.com",
+    "Port": 587,
+    "User": "no_reply@gamil.com",
+    "Password": "pakm bcpc pmzy idpl",
+    "From": "hrabconsultancypvt@gmail.com",
+    "FromName": "EventPlatform",
+    "EnableSsl": true
+  },
+  "Admin": {
+    "Email": "admin@platform.local",
+    "Password": "Admin@12345"
+  }
+}

@@ -1,0 +1,55 @@
+﻿import { Link, useLocation, useParams } from 'react-router-dom';
+import { CalendarDays, CheckCircle2, Clock, Download, MapPin, SearchX, Video, MailCheck } from 'lucide-react';
+import { api, assetUrl } from '../lib/api.js';
+import { useFetch, useTitle } from '../lib/hooks.js';
+import { fmtDate, fmtDateTime, fmtTime } from '../lib/format.js';
+import Logo from '../components/Logo.jsx';
+import { Badge, Button, CopyButton, Empty, Skeleton } from '../components/ui.jsx';
+
+export default function Confirmation() {
+  const { code } = useParams(); const fresh = useLocation().state?.fresh; useTitle('Registration confirmed');
+  const { data: r, loading, error, reload } = useFetch(() => api.get(`/api/public/registrations/${encodeURIComponent(code)}`, { auth: false }), [code]);
+  return (
+    <div style={{ minHeight: '100dvh', background: 'var(--paper)', '--stub-bg': 'var(--paper)' }}>
+      <header style={{ padding: '16px clamp(16px, 4vw, 40px)' }}><Logo size={36} /></header>
+      <main style={{ maxWidth: 560, margin: '0 auto', padding: '8px 16px 60px' }}>
+        {loading ? (<div className="stack" aria-busy="true"><Skeleton w="60%" h={32} /><Skeleton h={420} r={18} /></div>)
+          : error ? <div className="card"><Empty icon={SearchX} title={error.status === 404 ? 'Registration not found' : 'Could not load your registration'} text={error.status === 404 ? 'Check the registration ID in your email and try again.' : error.message} action={error.status === 404 ? <Button to="/">Go to ePlanner</Button> : <Button onClick={() => reload()}>Try again</Button>} /></div>
+          : (
+            <div className="stack lg">
+              <div className="center stack sm" style={{ alignItems: 'center' }}>
+                <div style={{ width: 60, height: 60, borderRadius: 20, background: 'var(--mint)', display: 'grid', placeItems: 'center' }}><CheckCircle2 size={32} /></div>
+                <h1>{r.status === 'Cancelled' ? 'Registration cancelled' : fresh ? "You're registered!" : 'Your registration'}</h1>
+                {r.status !== 'Cancelled' && <p className="muted" style={{ maxWidth: '44ch' }}><MailCheck size={15} style={{ verticalAlign: -2 }} /> A confirmation email is on its way to <b>{r.email}</b>.</p>}
+              </div>
+              <article className="stub" style={{ '--cut': '58%' }}>
+                <div style={{ padding: '24px 26px 30px' }} className="stack sm">
+                  <div className="row between"><Badge tone={r.status === 'Cancelled' ? 'red' : 'green'}>{r.status}</Badge><span className="small muted">{r.ticketCategory}</span></div>
+                  <h2 style={{ fontSize: '1.7rem' }}>{r.eventName}</h2>
+                  <div className="stack sm muted" style={{ gap: 6, marginTop: 4 }}>
+                    <span className="row" style={{ gap: 9 }}><CalendarDays size={16} />{fmtDate(r.date)}</span>
+                    <span className="row" style={{ gap: 9 }}><Clock size={16} />{fmtTime(r.startTime)} - {fmtTime(r.endTime)}</span>
+                    <span className="row" style={{ gap: 9, alignItems: 'flex-start' }}>{r.isOnline ? <Video size={16} style={{ marginTop: 3 }} /> : <MapPin size={16} style={{ marginTop: 3 }} />}{r.isOnline ? (r.onlineLink ? <a href={r.onlineLink} target="_blank" rel="noopener noreferrer">Join online</a> : 'Online event') : r.venue}</span>
+                  </div>
+                </div>
+                <div className="stub-cut" />
+                <div style={{ padding: '26px', display: 'grid', gridTemplateColumns: 'minmax(0,1fr) auto', gap: 18, alignItems: 'center' }}>
+                  <dl className="stack sm" style={{ margin: 0 }}>
+                    <div><dt className="small muted">Attendee</dt><dd style={{ margin: 0, fontWeight: 700 }}>{r.participantName}</dd></div>
+                    <div><dt className="small muted">Registration ID</dt><dd style={{ margin: 0, fontFamily: 'ui-monospace, monospace', fontWeight: 700, fontSize: '1.08rem', overflowWrap: 'anywhere' }}>{r.registrationId}</dd></div>
+                    <div><dt className="small muted">Registered</dt><dd style={{ margin: 0 }}>{fmtDateTime(r.registeredAt)}</dd></div>
+                  </dl>
+                  {r.status !== 'Cancelled' && <img src={assetUrl(r.ticketQrUrl)} alt={`QR ticket for ${r.registrationId}`} width={128} height={128} style={{ borderRadius: 10, border: '1px solid var(--line)', background: '#fff' }} />}
+                </div>
+              </article>
+              <div className="row wrap" style={{ justifyContent: 'center' }}>
+                {r.status !== 'Cancelled' && <a className="btn btn-primary" href={assetUrl(r.ticketQrUrl) + (r.ticketQrUrl.includes('?') ? '&' : '?') + 'download=true'} download><Download size={17} />Download ticket</a>}
+                <CopyButton text={r.registrationId} label="Copy ID" size="md" />
+                <Button variant="secondary" to={`/event/${r.eventSlug}`}>Back to event</Button>
+              </div>
+              <p className="muted small center">Keep your registration ID. You will need to show this ticket at the event.</p>
+            </div>)}
+      </main>
+    </div>
+  );
+}

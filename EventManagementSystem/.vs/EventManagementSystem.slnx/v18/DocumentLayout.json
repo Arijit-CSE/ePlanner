@@ -1,0 +1,311 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|c:\\users\\beraa\\onedrive\\desktop\\eventmanagement\\backend\\eventmanagementsystem\\eventmanagementsystem\\services\\helpers\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|solutionrelative:eventmanagementsystem\\services\\helpers\\mapper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|c:\\users\\beraa\\onedrive\\desktop\\eventmanagement\\backend\\eventmanagementsystem\\eventmanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|solutionrelative:eventmanagementsystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|c:\\users\\beraa\\onedrive\\desktop\\eventmanagement\\backend\\eventmanagementsystem\\eventmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|solutionrelative:eventmanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|c:\\users\\beraa\\onedrive\\desktop\\eventmanagement\\backend\\eventmanagementsystem\\eventmanagementsystem\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|solutionrelative:eventmanagementsystem\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|c:\\users\\beraa\\onedrive\\desktop\\eventmanagement\\backend\\eventmanagementsystem\\eventmanagementsystem\\services\\implementations\\publicpagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|solutionrelative:eventmanagementsystem\\services\\implementations\\publicpagebuilder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|c:\\users\\beraa\\onedrive\\desktop\\eventmanagement\\backend\\eventmanagementsystem\\eventmanagementsystem\\services\\implementations\\publiceventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|solutionrelative:eventmanagementsystem\\services\\implementations\\publiceventservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|c:\\users\\beraa\\onedrive\\desktop\\eventmanagement\\backend\\eventmanagementsystem\\eventmanagementsystem\\services\\infrastructure\\infrastructure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|solutionrelative:eventmanagementsystem\\services\\infrastructure\\infrastructure.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|c:\\users\\beraa\\onedrive\\desktop\\eventmanagement\\backend\\eventmanagementsystem\\eventmanagementsystem\\controllers\\landingpagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|solutionrelative:eventmanagementsystem\\controllers\\landingpagecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|c:\\users\\beraa\\onedrive\\desktop\\eventmanagement\\backend\\eventmanagementsystem\\eventmanagementsystem\\services\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|solutionrelative:eventmanagementsystem\\services\\serviceextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|c:\\users\\beraa\\onedrive\\desktop\\eventmanagement\\backend\\eventmanagementsystem\\eventmanagementsystem\\migrations\\20261213180332_next.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|solutionrelative:eventmanagementsystem\\migrations\\20261213180332_next.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|c:\\users\\beraa\\onedrive\\desktop\\eventmanagement\\backend\\eventmanagementsystem\\eventmanagementsystem\\repositories\\repositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|solutionrelative:eventmanagementsystem\\repositories\\repositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|c:\\users\\beraa\\onedrive\\desktop\\eventmanagement\\backend\\eventmanagementsystem\\eventmanagementsystem\\repositories\\irepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|solutionrelative:eventmanagementsystem\\repositories\\irepositories.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|c:\\users\\beraa\\onedrive\\desktop\\eventmanagement\\backend\\eventmanagementsystem\\eventmanagementsystem\\dotnet-tools.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|solutionrelative:eventmanagementsystem\\dotnet-tools.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|c:\\users\\beraa\\onedrive\\desktop\\eventmanagement\\backend\\eventmanagementsystem\\eventmanagementsystem\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|solutionrelative:eventmanagementsystem\\data\\appdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|c:\\users\\beraa\\onedrive\\desktop\\eventmanagement\\backend\\eventmanagementsystem\\eventmanagementsystem\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|solutionrelative:eventmanagementsystem\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|c:\\users\\beraa\\onedrive\\desktop\\eventmanagement\\backend\\eventmanagementsystem\\eventmanagementsystem\\eventmanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|solutionrelative:eventmanagementsystem\\eventmanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|c:\\users\\beraa\\onedrive\\desktop\\eventmanagement\\backend\\eventmanagementsystem\\eventmanagementsystem\\migrations\\20261213162202_add-migration initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F7FF8254-E52A-591A-CFD2-9FF2F6B750C9}|EventManagementSystem\\EventManagementSystem.csproj|solutionrelative:eventmanagementsystem\\migrations\\20261213162202_add-migration initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Mapper.cs",
+              "DocumentMoniker": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Services\\Helpers\\Mapper.cs",
+              "RelativeDocumentMoniker": "EventManagementSystem\\Services\\Helpers\\Mapper.cs",
+              "ToolTip": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Services\\Helpers\\Mapper.cs",
+              "RelativeToolTip": "EventManagementSystem\\Services\\Helpers\\Mapper.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwBsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-19T17:15:27.793Z",
+              "IsPinned": true,
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PublicEventService.cs",
+              "DocumentMoniker": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Services\\Implementations\\PublicEventService.cs",
+              "RelativeDocumentMoniker": "EventManagementSystem\\Services\\Implementations\\PublicEventService.cs",
+              "ToolTip": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Services\\Implementations\\PublicEventService.cs",
+              "RelativeToolTip": "EventManagementSystem\\Services\\Implementations\\PublicEventService.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAuwFgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T16:12:59.001Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "EventManagementSystem\\appsettings.json",
+              "ToolTip": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\appsettings.json",
+              "RelativeToolTip": "EventManagementSystem\\appsettings.json",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABAAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-10T15:17:36.931Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LandingPageController.cs",
+              "DocumentMoniker": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Controllers\\LandingPageController.cs",
+              "RelativeDocumentMoniker": "EventManagementSystem\\Controllers\\LandingPageController.cs",
+              "ToolTip": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Controllers\\LandingPageController.cs",
+              "RelativeToolTip": "EventManagementSystem\\Controllers\\LandingPageController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T17:38:16.916Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "EventManagementSystem\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\appsettings.Development.json",
+              "RelativeToolTip": "EventManagementSystem\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-10T19:53:17.837Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "EventManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Program.cs",
+              "RelativeToolTip": "EventManagementSystem\\Program.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAAAGUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T16:58:00.598Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Infrastructure.cs",
+              "DocumentMoniker": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Services\\Infrastructure\\Infrastructure.cs",
+              "RelativeDocumentMoniker": "EventManagementSystem\\Services\\Infrastructure\\Infrastructure.cs",
+              "ToolTip": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Services\\Infrastructure\\Infrastructure.cs",
+              "RelativeToolTip": "EventManagementSystem\\Services\\Infrastructure\\Infrastructure.cs",
+              "ViewState": "AgIAAGQAAAAAAAAAAAAQwBQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T16:16:51.974Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PublicPageBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Services\\Implementations\\PublicPageBuilder.cs",
+              "RelativeDocumentMoniker": "EventManagementSystem\\Services\\Implementations\\PublicPageBuilder.cs",
+              "ToolTip": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Services\\Implementations\\PublicPageBuilder.cs",
+              "RelativeToolTip": "EventManagementSystem\\Services\\Implementations\\PublicPageBuilder.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-16T17:56:06.435Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ServiceExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Services\\ServiceExtensions.cs",
+              "RelativeDocumentMoniker": "EventManagementSystem\\Services\\ServiceExtensions.cs",
+              "ToolTip": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Services\\ServiceExtensions.cs",
+              "RelativeToolTip": "EventManagementSystem\\Services\\ServiceExtensions.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T17:44:45.004Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20261213180332_next.cs",
+              "DocumentMoniker": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Migrations\\20261213180332_next.cs",
+              "RelativeDocumentMoniker": "EventManagementSystem\\Migrations\\20261213180332_next.cs",
+              "ToolTip": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Migrations\\20261213180332_next.cs",
+              "RelativeToolTip": "EventManagementSystem\\Migrations\\20261213180332_next.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T18:03:32.589Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Repositories.cs",
+              "DocumentMoniker": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Repositories\\Repositories.cs",
+              "RelativeDocumentMoniker": "EventManagementSystem\\Repositories\\Repositories.cs",
+              "ToolTip": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Repositories\\Repositories.cs",
+              "RelativeToolTip": "EventManagementSystem\\Repositories\\Repositories.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAUwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T17:54:05.575Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "IRepositories.cs",
+              "DocumentMoniker": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Repositories\\IRepositories.cs",
+              "RelativeDocumentMoniker": "EventManagementSystem\\Repositories\\IRepositories.cs",
+              "ToolTip": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Repositories\\IRepositories.cs",
+              "RelativeToolTip": "EventManagementSystem\\Repositories\\IRepositories.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAEwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T17:54:05.303Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "20261213162202_Add-Migration initial.cs",
+              "DocumentMoniker": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Migrations\\20261213162202_Add-Migration initial.cs",
+              "RelativeDocumentMoniker": "EventManagementSystem\\Migrations\\20261213162202_Add-Migration initial.cs",
+              "ToolTip": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Migrations\\20261213162202_Add-Migration initial.cs",
+              "RelativeToolTip": "EventManagementSystem\\Migrations\\20261213162202_Add-Migration initial.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T16:22:03.556Z",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppDbContextFactory.cs",
+              "DocumentMoniker": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Data\\AppDbContextFactory.cs",
+              "RelativeDocumentMoniker": "EventManagementSystem\\Data\\AppDbContextFactory.cs",
+              "ToolTip": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Data\\AppDbContextFactory.cs",
+              "RelativeToolTip": "EventManagementSystem\\Data\\AppDbContextFactory.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAuwCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-10T17:35:05.969Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "EventManagementSystem\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\Properties\\launchSettings.json",
+              "RelativeToolTip": "EventManagementSystem\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-10T19:23:07.774Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "dotnet-tools.json",
+              "DocumentMoniker": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\dotnet-tools.json",
+              "RelativeDocumentMoniker": "EventManagementSystem\\dotnet-tools.json",
+              "ToolTip": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\dotnet-tools.json",
+              "RelativeToolTip": "EventManagementSystem\\dotnet-tools.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-10T19:12:25.729Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "EventManagementSystem",
+              "DocumentMoniker": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\EventManagementSystem.csproj",
+              "RelativeDocumentMoniker": "EventManagementSystem\\EventManagementSystem.csproj",
+              "ToolTip": "C:\\Users\\beraa\\OneDrive\\Desktop\\EventManagement\\Backend\\EventManagementSystem\\EventManagementSystem\\EventManagementSystem.csproj",
+              "RelativeToolTip": "EventManagementSystem\\EventManagementSystem.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-10T18:59:49.44Z",
+              "OwnerCaption": "EventManagementSystem"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
