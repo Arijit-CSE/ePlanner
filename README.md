@@ -1,4 +1,5 @@
 # ePlanner: Event Management and Registration Platform
+https://e-planner-mu.vercel.app/
 
 Organizations create events, build a landing page and registration form, publish a public link, and manage participants. A platform administrator oversees organizations and events.
 
